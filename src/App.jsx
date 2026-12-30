@@ -72,6 +72,7 @@ import TaxationMA from './pages/TaxationMA';
 import Contact from './pages/Contact';
 import BlogPage from './pages/BlogPage';
 import BlogPost from './pages/BlogPost';
+import PrivacyPolicy from './pages/PrivacyPolicy';
 
 const Home = () => (
   <>
@@ -153,6 +154,7 @@ function App() {
           <Route path="/contact-us" element={<Contact />} />
           <Route path="/blog" element={<BlogPage />} />
           <Route path="/blog/:id" element={<BlogPost />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
         </Routes>
       </main>
       <Footer />

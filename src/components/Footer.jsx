@@ -135,6 +135,7 @@ const Footer = () => {
         { name: 'Home', href: '/' },
         { name: 'Contact Us', href: '/contact-us' },
         { name: 'Blog', href: '/blog' },
+        { name: 'Privacy Policy', href: '/privacy-policy' },
       ]
     }
   ];
